@@ -1,0 +1,18 @@
+[
+    {
+        "title" : "title of video one",
+        "url" : "videoOne.mp4"
+    },
+    {
+        "title" : "title of video two",
+        "url" : "videoTwo.mp4"
+    },
+    {
+        "title" : "title of video three",
+        "url" : "videoThree.mp4"
+    },
+    {
+        "title" : "title of video four",
+        "url" : "videoFour.mp4"
+    }
+]
